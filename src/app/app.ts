@@ -1,8 +1,12 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { TaskFiltersComponent } from "./components/task-filters/task.filetrs.component";
+import { CommonModule } from '@angular/common';
+import { MatToolbarModule } from '@angular/material/toolbar';
+import { MatIconModule } from '@angular/material/icon';
 
 @Component({
-  imports: [RouterOutlet],
+  imports: [CommonModule, TaskFiltersComponent, MatToolbarModule, MatIconModule,],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
