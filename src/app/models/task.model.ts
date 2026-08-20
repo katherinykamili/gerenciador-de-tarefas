@@ -1,4 +1,4 @@
-description: string;export type TaskPriority = 'Baixa' | 'Média' | 'Alta';
+export type TaskPriority = 'Baixa' | 'Média' | 'Alta';
 export type TaskStatus = 'Pendente' | 'Concluída';
 
 export interface Task {
